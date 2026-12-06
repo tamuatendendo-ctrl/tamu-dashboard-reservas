@@ -4,17 +4,17 @@
     "airbnb_responsavel": "responsavel_apto",
     "outros_canais": "Não definido",
     "apartamentos_considerados": 72,
-    "atualizado_em": "2026-12-05"
+    "atualizado_em": "2026-12-06"
   },
   "totais": {
     "reservas_historico": 10186,
-    "reservas_futuras_checkin": 413,
+    "reservas_futuras_checkin": 392,
     "reservas_nossos_aptos": 8029,
     "reservas_fora_cadastro": 2157,
     "reservas_sem_apto": 2157,
-    "reservas_booked": 9307,
+    "reservas_booked": 9306,
     "reservas_reserved": 1,
-    "reservas_canceled": 878,
+    "reservas_canceled": 879,
     "reservas_blocked": 0,
     "reservas_maintenance": 0
   },
@@ -129996,20 +129996,6 @@
       "tipo": "booked"
     },
     {
-      "id_reserva": "6ab1ad849465e63bd6bdc2e8",
-      "codigo_apto": "161095C",
-      "no_cadastro_mestre": true,
-      "responsavel_apto": "Evellyn",
-      "responsavel_reserva": "Evellyn",
-      "canal": "Booking",
-      "ano": "2026",
-      "mes": "2026-09",
-      "checkin": "2027-02-05",
-      "checkout": "2027-02-10",
-      "status": "booked",
-      "tipo": "booked"
-    },
-    {
       "id_reserva": "6ab17e6f15407a8fc4cc9696",
       "codigo_apto": "161191",
       "no_cadastro_mestre": true,
@@ -142494,6 +142480,20 @@
       "mes": "2026-10",
       "checkin": "2027-02-05",
       "checkout": "2027-02-11",
+      "status": "canceled",
+      "tipo": "canceled"
+    },
+    {
+      "id_reserva": "6ab1ad849465e63bd6bdc2e8",
+      "codigo_apto": "161095C",
+      "no_cadastro_mestre": true,
+      "responsavel_apto": "Evellyn",
+      "responsavel_reserva": "Evellyn",
+      "canal": "Booking",
+      "ano": "2026",
+      "mes": "2026-09",
+      "checkin": "2027-02-05",
+      "checkout": "2027-02-10",
       "status": "canceled",
       "tipo": "canceled"
     },
