@@ -4,15 +4,15 @@
     "airbnb_responsavel": "responsavel_apto",
     "outros_canais": "Não definido",
     "apartamentos_considerados": 72,
-    "atualizado_em": "2026-12-16"
+    "atualizado_em": "2026-12-17"
   },
   "totais": {
-    "reservas_historico": 10326,
-    "reservas_futuras_checkin": 413,
-    "reservas_nossos_aptos": 8137,
+    "reservas_historico": 10328,
+    "reservas_futuras_checkin": 402,
+    "reservas_nossos_aptos": 8139,
     "reservas_fora_cadastro": 2189,
     "reservas_sem_apto": 2189,
-    "reservas_booked": 9417,
+    "reservas_booked": 9419,
     "reservas_reserved": 1,
     "reservas_canceled": 908,
     "reservas_blocked": 0,
@@ -126118,6 +126118,20 @@
       "tipo": "booked"
     },
     {
+      "id_reserva": "6b2354338ac8c45668ca7e9b",
+      "codigo_apto": "161183",
+      "no_cadastro_mestre": true,
+      "responsavel_apto": "Thiago",
+      "responsavel_reserva": "Não definido",
+      "canal": "Sem canal",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2026-12-17",
+      "checkout": "2026-12-19",
+      "status": "booked",
+      "tipo": "booked"
+    },
+    {
       "id_reserva": "6b2308bf78f3458b8527b044",
       "codigo_apto": "161192",
       "no_cadastro_mestre": true,
@@ -128872,6 +128886,20 @@
       "mes": "2026-10",
       "checkin": "2027-01-30",
       "checkout": "2027-02-09",
+      "status": "booked",
+      "tipo": "booked"
+    },
+    {
+      "id_reserva": "6b2329ab2a1562cb4b94f614",
+      "codigo_apto": "161146",
+      "no_cadastro_mestre": true,
+      "responsavel_apto": "Thiago",
+      "responsavel_reserva": "Thiago",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2027-01-29",
+      "checkout": "2027-02-10",
       "status": "booked",
       "tipo": "booked"
     },
@@ -144769,9 +144797,9 @@
       "codigo_apto": "161146",
       "responsavel_apto": "Thiago",
       "reservas_2025": 96,
-      "reservas_2026": 85,
-      "reservas_total": 181,
-      "airbnb": 178,
+      "reservas_2026": 86,
+      "reservas_total": 182,
+      "airbnb": 179,
       "booking": 1,
       "website": 1,
       "outro": 0,
@@ -144985,13 +145013,13 @@
       "codigo_apto": "161183",
       "responsavel_apto": "Thiago",
       "reservas_2025": 0,
-      "reservas_2026": 43,
-      "reservas_total": 43,
+      "reservas_2026": 44,
+      "reservas_total": 44,
       "airbnb": 38,
       "booking": 2,
       "website": 0,
       "outro": 0,
-      "sem_canal": 3
+      "sem_canal": 4
     },
     {
       "codigo_apto": "161184",
