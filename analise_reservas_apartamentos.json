@@ -7,13 +7,13 @@
     "atualizado_em": "2026-12-19"
   },
   "totais": {
-    "reservas_historico": 10409,
-    "reservas_futuras_checkin": 401,
-    "reservas_nossos_aptos": 8159,
+    "reservas_historico": 10411,
+    "reservas_futuras_checkin": 403,
+    "reservas_nossos_aptos": 8161,
     "reservas_fora_cadastro": 2250,
     "reservas_sem_apto": 2250,
-    "reservas_booked": 9490,
-    "reservas_reserved": 1,
+    "reservas_booked": 9491,
+    "reservas_reserved": 2,
     "reservas_canceled": 918,
     "reservas_blocked": 0,
     "reservas_maintenance": 0
@@ -125558,6 +125558,20 @@
       "tipo": "booked"
     },
     {
+      "id_reserva": "6b26eb12c67825c642ccb1c8",
+      "codigo_apto": "161129",
+      "no_cadastro_mestre": true,
+      "responsavel_apto": "Evellyn",
+      "responsavel_reserva": "Não definido",
+      "canal": "Sem canal",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2026-12-30",
+      "checkout": "2027-01-05",
+      "status": "reserved",
+      "tipo": "reserved"
+    },
+    {
       "id_reserva": "6b1efacee719ce8ee71866fc",
       "codigo_apto": "161175B",
       "no_cadastro_mestre": true,
@@ -126492,6 +126506,20 @@
       "mes": "2026-12",
       "checkin": "2026-12-19",
       "checkout": "2026-12-26",
+      "status": "booked",
+      "tipo": "booked"
+    },
+    {
+      "id_reserva": "6b26e75fb78cb0affc74ee4f",
+      "codigo_apto": "161139",
+      "no_cadastro_mestre": true,
+      "responsavel_apto": "Thiago",
+      "responsavel_reserva": "Thiago",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2026-12-19",
+      "checkout": "2026-12-20",
       "status": "booked",
       "tipo": "booked"
     },
@@ -145907,9 +145935,9 @@
       "codigo_apto": "161139",
       "responsavel_apto": "Thiago",
       "reservas_2025": 89,
-      "reservas_2026": 94,
-      "reservas_total": 183,
-      "airbnb": 176,
+      "reservas_2026": 95,
+      "reservas_total": 184,
+      "airbnb": 177,
       "booking": 3,
       "website": 2,
       "outro": 0,
@@ -146303,13 +146331,13 @@
       "codigo_apto": "161129",
       "responsavel_apto": "Evellyn",
       "reservas_2025": 90,
-      "reservas_2026": 117,
-      "reservas_total": 210,
+      "reservas_2026": 118,
+      "reservas_total": 211,
       "airbnb": 201,
       "booking": 8,
       "website": 0,
       "outro": 0,
-      "sem_canal": 1
+      "sem_canal": 2
     },
     {
       "codigo_apto": "161131",
