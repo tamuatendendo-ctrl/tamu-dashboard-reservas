@@ -7,12 +7,12 @@
     "atualizado_em": "2026-12-20"
   },
   "totais": {
-    "reservas_historico": 10419,
-    "reservas_futuras_checkin": 394,
+    "reservas_historico": 10421,
+    "reservas_futuras_checkin": 396,
     "reservas_nossos_aptos": 8167,
-    "reservas_fora_cadastro": 2252,
-    "reservas_sem_apto": 2252,
-    "reservas_booked": 9499,
+    "reservas_fora_cadastro": 2254,
+    "reservas_sem_apto": 2254,
+    "reservas_booked": 9501,
     "reservas_reserved": 2,
     "reservas_canceled": 918,
     "reservas_blocked": 0,
@@ -130472,6 +130472,20 @@
       "tipo": "booked"
     },
     {
+      "id_reserva": "6b281a6c83cc999d1cd138b9",
+      "codigo_apto": "161166A",
+      "no_cadastro_mestre": false,
+      "responsavel_apto": "Fora do cadastro",
+      "responsavel_reserva": "Fora do cadastro",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2027-01-20",
+      "checkout": "2027-01-25",
+      "status": "booked",
+      "tipo": "booked"
+    },
+    {
       "id_reserva": "6b1de8d81f121e718452c5f8",
       "codigo_apto": "161111A",
       "no_cadastro_mestre": true,
@@ -131322,6 +131336,20 @@
       "mes": "2026-10",
       "checkin": "2027-01-13",
       "checkout": "2027-01-19",
+      "status": "booked",
+      "tipo": "booked"
+    },
+    {
+      "id_reserva": "6b281cffa4adc68b2c00e23b",
+      "codigo_apto": "161132A",
+      "no_cadastro_mestre": false,
+      "responsavel_apto": "Fora do cadastro",
+      "responsavel_reserva": "Fora do cadastro",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2027-01-12",
+      "checkout": "2027-01-16",
       "status": "booked",
       "tipo": "booked"
     },
@@ -158814,6 +158842,12 @@
       "status": "booked"
     },
     {
+      "codigo_apto": "161166A",
+      "canal": "Airbnb",
+      "id_reserva": "6b281a6c83cc999d1cd138b9",
+      "status": "booked"
+    },
+    {
       "codigo_apto": "161204",
       "canal": "Airbnb",
       "id_reserva": "6b1952485fa6164dbab88aab",
@@ -158901,6 +158935,12 @@
       "codigo_apto": "161195",
       "canal": "Airbnb",
       "id_reserva": "6aff0ccdf5b325d946483198",
+      "status": "booked"
+    },
+    {
+      "codigo_apto": "161132A",
+      "canal": "Airbnb",
+      "id_reserva": "6b281cffa4adc68b2c00e23b",
       "status": "booked"
     },
     {
