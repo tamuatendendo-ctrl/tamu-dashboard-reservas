@@ -4,15 +4,15 @@
     "airbnb_responsavel": "responsavel_apto",
     "outros_canais": "Não definido",
     "apartamentos_considerados": 72,
-    "atualizado_em": "2026-12-19"
+    "atualizado_em": "2026-12-20"
   },
   "totais": {
-    "reservas_historico": 10414,
-    "reservas_futuras_checkin": 406,
+    "reservas_historico": 10415,
+    "reservas_futuras_checkin": 390,
     "reservas_nossos_aptos": 8163,
-    "reservas_fora_cadastro": 2251,
-    "reservas_sem_apto": 2251,
-    "reservas_booked": 9494,
+    "reservas_fora_cadastro": 2252,
+    "reservas_sem_apto": 2252,
+    "reservas_booked": 9495,
     "reservas_reserved": 2,
     "reservas_canceled": 918,
     "reservas_blocked": 0,
@@ -132950,6 +132950,20 @@
       "tipo": "booked"
     },
     {
+      "id_reserva": "6b274268eda1094c5cf69307",
+      "codigo_apto": "161135A",
+      "no_cadastro_mestre": false,
+      "responsavel_apto": "Fora do cadastro",
+      "responsavel_reserva": "Fora do cadastro",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2027-03-05",
+      "checkout": "2027-03-10",
+      "status": "booked",
+      "tipo": "booked"
+    },
+    {
       "id_reserva": "6b0b8d6b6775d4f4a420fb29",
       "codigo_apto": "161132A",
       "no_cadastro_mestre": false,
@@ -159017,6 +159031,12 @@
       "codigo_apto": "161135A",
       "canal": "Airbnb",
       "id_reserva": "6b1ec1ec3b1dad1767c739f8",
+      "status": "booked"
+    },
+    {
+      "codigo_apto": "161135A",
+      "canal": "Airbnb",
+      "id_reserva": "6b274268eda1094c5cf69307",
       "status": "booked"
     },
     {
