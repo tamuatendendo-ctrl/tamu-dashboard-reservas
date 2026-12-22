@@ -7,14 +7,14 @@
     "atualizado_em": "2026-12-22"
   },
   "totais": {
-    "reservas_historico": 10437,
-    "reservas_futuras_checkin": 395,
-    "reservas_nossos_aptos": 8180,
-    "reservas_fora_cadastro": 2257,
-    "reservas_sem_apto": 2257,
-    "reservas_booked": 9514,
-    "reservas_reserved": 2,
-    "reservas_canceled": 921,
+    "reservas_historico": 10445,
+    "reservas_futuras_checkin": 403,
+    "reservas_nossos_aptos": 8184,
+    "reservas_fora_cadastro": 2261,
+    "reservas_sem_apto": 2261,
+    "reservas_booked": 9520,
+    "reservas_reserved": 1,
+    "reservas_canceled": 924,
     "reservas_blocked": 0,
     "reservas_maintenance": 0
   },
@@ -125544,20 +125544,6 @@
       "tipo": "booked"
     },
     {
-      "id_reserva": "6b214d8959d8300882a8e4da",
-      "codigo_apto": "161201",
-      "no_cadastro_mestre": false,
-      "responsavel_apto": "Fora do cadastro",
-      "responsavel_reserva": "Fora do cadastro",
-      "canal": "Airbnb",
-      "ano": "2026",
-      "mes": "2026-12",
-      "checkin": "2026-12-30",
-      "checkout": "2027-01-04",
-      "status": "booked",
-      "tipo": "booked"
-    },
-    {
       "id_reserva": "6b26eb12c67825c642ccb1c8",
       "codigo_apto": "161129",
       "no_cadastro_mestre": true,
@@ -125568,8 +125554,8 @@
       "mes": "2026-12",
       "checkin": "2026-12-30",
       "checkout": "2027-01-05",
-      "status": "reserved",
-      "tipo": "reserved"
+      "status": "booked",
+      "tipo": "booked"
     },
     {
       "id_reserva": "6b1efacee719ce8ee71866fc",
@@ -126384,6 +126370,34 @@
       "tipo": "booked"
     },
     {
+      "id_reserva": "6b2a82eddca8479e396db9a5",
+      "codigo_apto": "161204",
+      "no_cadastro_mestre": false,
+      "responsavel_apto": "Fora do cadastro",
+      "responsavel_reserva": "Fora do cadastro",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2026-12-22",
+      "checkout": "2026-12-26",
+      "status": "booked",
+      "tipo": "booked"
+    },
+    {
+      "id_reserva": "6b2a7c197b6ba1987e770042",
+      "codigo_apto": "161121",
+      "no_cadastro_mestre": true,
+      "responsavel_apto": "Evellyn",
+      "responsavel_reserva": "Evellyn",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2026-12-22",
+      "checkout": "2026-12-24",
+      "status": "booked",
+      "tipo": "booked"
+    },
+    {
       "id_reserva": "6afe0d554f250e5d046afdbe",
       "codigo_apto": "161103B",
       "no_cadastro_mestre": true,
@@ -126462,20 +126476,6 @@
       "canal": "Airbnb",
       "ano": "2026",
       "mes": "2026-12",
-      "checkin": "2026-12-21",
-      "checkout": "2026-12-24",
-      "status": "booked",
-      "tipo": "booked"
-    },
-    {
-      "id_reserva": "6b06d08e170abf73412ca009",
-      "codigo_apto": "161132A",
-      "no_cadastro_mestre": false,
-      "responsavel_apto": "Fora do cadastro",
-      "responsavel_reserva": "Fora do cadastro",
-      "canal": "Airbnb",
-      "ano": "2026",
-      "mes": "2026-11",
       "checkin": "2026-12-21",
       "checkout": "2026-12-24",
       "status": "booked",
@@ -129912,6 +129912,20 @@
       "tipo": "booked"
     },
     {
+      "id_reserva": "6b2a8fb7fab4a8912655fe98",
+      "codigo_apto": "161195",
+      "no_cadastro_mestre": false,
+      "responsavel_apto": "Fora do cadastro",
+      "responsavel_reserva": "Fora do cadastro",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2027-01-29",
+      "checkout": "2027-01-31",
+      "status": "booked",
+      "tipo": "booked"
+    },
+    {
       "id_reserva": "6b2329ab2a1562cb4b94f614",
       "codigo_apto": "161146",
       "no_cadastro_mestre": true,
@@ -130006,6 +130020,20 @@
       "mes": "2026-11",
       "checkin": "2027-01-28",
       "checkout": "2027-02-03",
+      "status": "booked",
+      "tipo": "booked"
+    },
+    {
+      "id_reserva": "6b2a63cbc293713ef57eb137",
+      "codigo_apto": "161187",
+      "no_cadastro_mestre": true,
+      "responsavel_apto": "Evellyn",
+      "responsavel_reserva": "Evellyn",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2027-01-27",
+      "checkout": "2027-01-31",
       "status": "booked",
       "tipo": "booked"
     },
@@ -130220,6 +130248,20 @@
       "tipo": "booked"
     },
     {
+      "id_reserva": "6b2a98cf0d73df071f1992bb",
+      "codigo_apto": "161027",
+      "no_cadastro_mestre": true,
+      "responsavel_apto": "Evellyn",
+      "responsavel_reserva": "Evellyn",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2027-01-23",
+      "checkout": "2027-01-26",
+      "status": "booked",
+      "tipo": "booked"
+    },
+    {
       "id_reserva": "6b255c4a097cef4db9df5236",
       "codigo_apto": "161197A",
       "no_cadastro_mestre": true,
@@ -130328,6 +130370,20 @@
       "mes": "2026-12",
       "checkin": "2027-01-22",
       "checkout": "2027-01-27",
+      "status": "booked",
+      "tipo": "booked"
+    },
+    {
+      "id_reserva": "6b2a8c0178c6baa27db5a02b",
+      "codigo_apto": "161146",
+      "no_cadastro_mestre": true,
+      "responsavel_apto": "Thiago",
+      "responsavel_reserva": "Thiago",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2027-01-22",
+      "checkout": "2027-01-25",
       "status": "booked",
       "tipo": "booked"
     },
@@ -131069,6 +131125,20 @@
       "ano": "2026",
       "mes": "2026-10",
       "checkin": "2027-01-16",
+      "checkout": "2027-01-18",
+      "status": "booked",
+      "tipo": "booked"
+    },
+    {
+      "id_reserva": "6b2a94095c6084b5e1577134",
+      "codigo_apto": "161166A",
+      "no_cadastro_mestre": false,
+      "responsavel_apto": "Fora do cadastro",
+      "responsavel_reserva": "Fora do cadastro",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2027-01-15",
       "checkout": "2027-01-18",
       "status": "booked",
       "tipo": "booked"
@@ -132628,6 +132698,20 @@
       "tipo": "booked"
     },
     {
+      "id_reserva": "6b2a980b5c6084b5e157e39c",
+      "codigo_apto": "161039",
+      "no_cadastro_mestre": false,
+      "responsavel_apto": "Fora do cadastro",
+      "responsavel_reserva": "Fora do cadastro",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2027-02-05",
+      "checkout": "2027-02-10",
+      "status": "booked",
+      "tipo": "booked"
+    },
+    {
       "id_reserva": "6b2194dbd4951584034882fc",
       "codigo_apto": "161162A",
       "no_cadastro_mestre": false,
@@ -132652,20 +132736,6 @@
       "mes": "2026-12",
       "checkin": "2027-02-05",
       "checkout": "2027-02-10",
-      "status": "booked",
-      "tipo": "booked"
-    },
-    {
-      "id_reserva": "6b1c3972877bbb0fc74613c5",
-      "codigo_apto": "161137A",
-      "no_cadastro_mestre": false,
-      "responsavel_apto": "Fora do cadastro",
-      "responsavel_reserva": "Fora do cadastro",
-      "canal": "Airbnb",
-      "ano": "2026",
-      "mes": "2026-12",
-      "checkin": "2027-02-05",
-      "checkout": "2027-02-11",
       "status": "booked",
       "tipo": "booked"
     },
@@ -144290,6 +144360,20 @@
       "tipo": "canceled"
     },
     {
+      "id_reserva": "6b214d8959d8300882a8e4da",
+      "codigo_apto": "161201",
+      "no_cadastro_mestre": false,
+      "responsavel_apto": "Fora do cadastro",
+      "responsavel_reserva": "Fora do cadastro",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2026-12-30",
+      "checkout": "2027-01-04",
+      "status": "canceled",
+      "tipo": "canceled"
+    },
+    {
       "id_reserva": "6b11618967ee4b66bac2a1aa",
       "codigo_apto": "161129",
       "no_cadastro_mestre": true,
@@ -144650,6 +144734,20 @@
       "mes": "2026-11",
       "checkin": "2026-12-23",
       "checkout": "2027-01-07",
+      "status": "canceled",
+      "tipo": "canceled"
+    },
+    {
+      "id_reserva": "6b06d08e170abf73412ca009",
+      "codigo_apto": "161132A",
+      "no_cadastro_mestre": false,
+      "responsavel_apto": "Fora do cadastro",
+      "responsavel_reserva": "Fora do cadastro",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-11",
+      "checkin": "2026-12-21",
+      "checkout": "2026-12-24",
       "status": "canceled",
       "tipo": "canceled"
     },
@@ -145830,6 +145928,20 @@
       "tipo": "canceled"
     },
     {
+      "id_reserva": "6b1c3972877bbb0fc74613c5",
+      "codigo_apto": "161137A",
+      "no_cadastro_mestre": false,
+      "responsavel_apto": "Fora do cadastro",
+      "responsavel_reserva": "Fora do cadastro",
+      "canal": "Airbnb",
+      "ano": "2026",
+      "mes": "2026-12",
+      "checkin": "2027-02-05",
+      "checkout": "2027-02-11",
+      "status": "canceled",
+      "tipo": "canceled"
+    },
+    {
       "id_reserva": "6b1ba843dac801265cb5d4d9",
       "codigo_apto": "161027",
       "no_cadastro_mestre": true,
@@ -146323,9 +146435,9 @@
       "codigo_apto": "161146",
       "responsavel_apto": "Thiago",
       "reservas_2025": 96,
-      "reservas_2026": 87,
-      "reservas_total": 183,
-      "airbnb": 180,
+      "reservas_2026": 88,
+      "reservas_total": 184,
+      "airbnb": 181,
       "booking": 1,
       "website": 1,
       "outro": 0,
@@ -146611,9 +146723,9 @@
       "codigo_apto": "161027",
       "responsavel_apto": "Evellyn",
       "reservas_2025": 96,
-      "reservas_2026": 73,
-      "reservas_total": 174,
-      "airbnb": 166,
+      "reservas_2026": 74,
+      "reservas_total": 175,
+      "airbnb": 167,
       "booking": 3,
       "website": 1,
       "outro": 0,
@@ -146671,9 +146783,9 @@
       "codigo_apto": "161121",
       "responsavel_apto": "Evellyn",
       "reservas_2025": 95,
-      "reservas_2026": 96,
-      "reservas_total": 198,
-      "airbnb": 193,
+      "reservas_2026": 97,
+      "reservas_total": 199,
+      "airbnb": 194,
       "booking": 5,
       "website": 0,
       "outro": 0,
@@ -146911,9 +147023,9 @@
       "codigo_apto": "161187",
       "responsavel_apto": "Evellyn",
       "reservas_2025": 0,
-      "reservas_2026": 95,
-      "reservas_total": 95,
-      "airbnb": 94,
+      "reservas_2026": 96,
+      "reservas_total": 96,
+      "airbnb": 95,
       "booking": 1,
       "website": 0,
       "outro": 0,
@@ -158676,12 +158788,6 @@
       "status": "booked"
     },
     {
-      "codigo_apto": "161201",
-      "canal": "Airbnb",
-      "id_reserva": "6b214d8959d8300882a8e4da",
-      "status": "booked"
-    },
-    {
       "codigo_apto": "161200",
       "canal": "Airbnb",
       "id_reserva": "6b255a33dd0159384dce842c",
@@ -158760,15 +158866,15 @@
       "status": "booked"
     },
     {
-      "codigo_apto": "161203",
+      "codigo_apto": "161204",
       "canal": "Airbnb",
-      "id_reserva": "6b1991c4f5bcbb054bf32ece",
+      "id_reserva": "6b2a82eddca8479e396db9a5",
       "status": "booked"
     },
     {
-      "codigo_apto": "161132A",
+      "codigo_apto": "161203",
       "canal": "Airbnb",
-      "id_reserva": "6b06d08e170abf73412ca009",
+      "id_reserva": "6b1991c4f5bcbb054bf32ece",
       "status": "booked"
     },
     {
@@ -159018,6 +159124,12 @@
       "status": "booked"
     },
     {
+      "codigo_apto": "161195",
+      "canal": "Airbnb",
+      "id_reserva": "6b2a8fb7fab4a8912655fe98",
+      "status": "booked"
+    },
+    {
       "codigo_apto": "161135A",
       "canal": "Airbnb",
       "id_reserva": "6b1175f90a60284d67896e74",
@@ -159135,6 +159247,12 @@
       "codigo_apto": "161132A",
       "canal": "Airbnb",
       "id_reserva": "6ae5030a63b63cb3d31dd5c4",
+      "status": "booked"
+    },
+    {
+      "codigo_apto": "161166A",
+      "canal": "Airbnb",
+      "id_reserva": "6b2a94095c6084b5e1577134",
       "status": "booked"
     },
     {
@@ -159282,15 +159400,15 @@
       "status": "booked"
     },
     {
-      "codigo_apto": "161162A",
+      "codigo_apto": "161039",
       "canal": "Airbnb",
-      "id_reserva": "6b2194dbd4951584034882fc",
+      "id_reserva": "6b2a980b5c6084b5e157e39c",
       "status": "booked"
     },
     {
-      "codigo_apto": "161137A",
+      "codigo_apto": "161162A",
       "canal": "Airbnb",
-      "id_reserva": "6b1c3972877bbb0fc74613c5",
+      "id_reserva": "6b2194dbd4951584034882fc",
       "status": "booked"
     },
     {
@@ -160338,6 +160456,12 @@
       "status": "canceled"
     },
     {
+      "codigo_apto": "161201",
+      "canal": "Airbnb",
+      "id_reserva": "6b214d8959d8300882a8e4da",
+      "status": "canceled"
+    },
+    {
       "codigo_apto": "161137A",
       "canal": "Airbnb",
       "id_reserva": "6ae55be5f4c44e67dea10803",
@@ -160389,6 +160513,12 @@
       "codigo_apto": "161199",
       "canal": "Sem canal",
       "id_reserva": "6aff6de20dd32f475e5a0e75",
+      "status": "canceled"
+    },
+    {
+      "codigo_apto": "161132A",
+      "canal": "Airbnb",
+      "id_reserva": "6b06d08e170abf73412ca009",
       "status": "canceled"
     },
     {
@@ -160503,6 +160633,12 @@
       "codigo_apto": "161132A",
       "canal": "Airbnb",
       "id_reserva": "6af3934ec784521cfe3d592a",
+      "status": "canceled"
+    },
+    {
+      "codigo_apto": "161137A",
+      "canal": "Airbnb",
+      "id_reserva": "6b1c3972877bbb0fc74613c5",
       "status": "canceled"
     },
     {
